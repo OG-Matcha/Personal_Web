@@ -14,7 +14,9 @@ const NODE_TYPE: Record<string, Record<string, unknown>> = {
   catalyst: { '@type': 'CreativeWork', award: '6th TSMC IT CareerHack, AI Ops track, 1st place (2025)', team: true },
   // The lab's site: he led the redo, members keep their own pages, so he is a
   // contributor. The live site is in sameAs (from links); url is this case page.
-  ifalab: { '@type': 'CreativeWork', genre: 'Website', team: true },
+  // `about` names the lab itself by the @id its own site declares (2026-11-29: this page outranked the lab's site
+  // for 中央資管 IFA Lab; the page is about the redo, the lab is the lab site's entity)
+  ifalab: { '@type': 'CreativeWork', genre: 'Website', team: true, about: { '@type': 'ResearchOrganization', '@id': 'https://ifalab-ncu.com/#org', name: 'IFA Lab', url: 'https://ifalab-ncu.com/' } },
   finctory: { '@type': 'Organization', '@id': 'https://www.finctory.com/#org' },
   surprice: { '@type': 'WebApplication', applicationCategory: 'ShoppingApplication', operatingSystem: 'Web', browserRequirements: 'Requires a modern mobile or desktop browser' },
   taobao: { '@type': 'SoftwareApplication', applicationCategory: 'ShoppingApplication', operatingSystem: 'Chrome' },

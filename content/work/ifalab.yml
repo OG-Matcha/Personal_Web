@@ -16,7 +16,10 @@ org: 中央大學資訊管理學系 智能金融分析實驗室
 orgUrl: https://ifalab-ncu.com/zh-tw/
 period: { start: 2026-11, end: null } # null = 進行中
 status: 已上線
-seoDescription: IFA Lab 實驗室網站：中央大學資管系智能金融分析實驗室的中英雙語網站，66 頁，黏土質感的 3D 和會附出處回答的「問 K 喵」。黃鉅燊是創始成員，主導這次改版。
+# 2026-11-29：「中央資管 IFA Lab」這頁排在實驗室官網前面。這頁是作品紀錄，搜尋標題寫明是改版作品、
+# 摘要第一句先指向官網，讓搜尋引擎和 AI 摘要把實驗室本身交給 ifalab-ncu.com
+seoTitle: IFA Lab 網站改版作品（設計與開發）
+seoDescription: 我主導的 IFA Lab 網站改版作品紀錄；實驗室官方網站是 ifalab-ncu.com。中央大學資管系智能金融分析實驗室的中英雙語網站，66 頁，黏土質感的 3D 和會附出處回答的「問 K 喵」。
 
 links:
   - label: 實驗室網站 ifalab-ncu.com
