@@ -18,6 +18,8 @@ org: 斐闊 Finctory
 orgUrl: https://www.finctory.com/
 period: { start: 2025-04, end: null }
 status: 已上線
+# 搜尋結果的摘要（Bing 建議 120–160 字）；頁面上的 summary 不變。
+seoDescription: 找好康 SurPrice：跨通路找特價。每家超市、藥妝、量販都有自己的 DM，想比價就得一份一份翻；找好康把各家 DM 的優惠收在同一頁，算好單位價格、標出還剩幾天，出門前就知道附近哪家門市能用。手機瀏覽器打開就能用，不用下載。黃鉅燊是技術長兼主要開發。
 links:
   - label: 打開找好康
     labelEn: Open SurPrice

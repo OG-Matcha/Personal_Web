@@ -17,6 +17,8 @@ orgUrl: https://medalink.ai/
 period: { start: 2026-07, end: null } # null = 進行中
 team: 2 人（FDPM 1 / FDE 1）
 status: 已上線
+# 搜尋結果的摘要（Bing 建議 120–160 字）；頁面上的 summary 不變。
+seoDescription: 醫數行銷 MedaLink：診所的 AI 櫃檯。LINE、FB、IG 和官網的私訊進同一個收件匣，AI 照診所自己的規則回答，再把人帶進醫師、診間、儀器都空得出來的時段；提醒、改約、術後衛教和半年回診也一起接手。兩人團隊從需求做到上線，黃鉅燊是共同創辦人暨前線部署工程師。
 # 用 scripts/covers/medalink.html 畫的，node scripts/make-covers.mjs medalink 產生。
 # medalink-1.jpg 現在只被那份設計稿引用，不再直接當封面。
 links:

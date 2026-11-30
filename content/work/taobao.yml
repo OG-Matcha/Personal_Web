@@ -22,6 +22,8 @@ org: 斐闊 Finctory
 orgUrl: https://www.finctory.com/
 period: { start: 2025-06, end: null }
 status: 已上架
+# 搜尋結果的摘要（Bing 建議 120–160 字）；頁面上的 summary 不變。
+seoDescription: 淘換算：逛淘寶，價格旁邊直接出現台幣。在淘寶和天貓買東西，每看到一個人民幣價格就得自己乘一次匯率；裝了這個 Chrome 擴充功能，商品頁、搜尋結果和購物車的價格旁邊會直接標出新台幣，匯率每天自己更新；不用登入，全程在你的瀏覽器裡算。黃鉅燊獨立開發。
 links:
   - label: Chrome 線上應用程式商店
     labelEn: Chrome Web Store

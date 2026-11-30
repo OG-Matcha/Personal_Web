@@ -9,6 +9,8 @@ org: 國立中央大學資訊管理學系（113 年度國科會大專學生研�
 orgUrl: null
 period: { start: 2024-03, end: 2024-09 }
 status: 已結案
+# 搜尋結果的摘要（Bing 建議 120–160 字）；頁面上的 summary 不變。
+seoDescription: PhishForge：讓 AI 寫出分不出真假的釣魚信，資安演練才有用。範本式的演練信用過幾次，員工就認得了；PhishForge 依部門和近期情境寫出客製的釣魚信和仿冒登入頁，再告訴企業有多少人開信、點連結、填了表單，只記錄行為、不存密碼。大專校院資訊應用服務創新競賽資安應用組第一名；黃鉅燊負責後端與 AI 工程。
 cover: /images/phishforge-1.png
 thumbnail: /images/phishforge-1.png
 # The logo sits right of centre; crop evenly so its last letter stays in.

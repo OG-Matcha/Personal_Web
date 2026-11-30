@@ -51,6 +51,12 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./.output/public
+      # The sitemap again, on its own, for the IndexNow job after the deploy.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sitemap
+          path: ./.output/public/sitemap.xml
+          retention-days: 1
   # Deployment job
   deploy:
     # Add a dependency to the build job
@@ -69,3 +75,20 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+  # Once the pages are live: tell Bing and the other IndexNow engines to recrawl
+  # (scripts/indexnow.mjs). Not blocking: an IndexNow outage is not a failed deploy.
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: sitemap
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/indexnow.mjs sitemap.xml
