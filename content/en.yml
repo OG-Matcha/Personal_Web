@@ -260,7 +260,7 @@ works:
         label: One set in Chinese, one in English
       - value: '100'
         label: Lighthouse SEO and Best Practices (measured 2026-11-28)
-      - value: 42 checks
+      - value: 40+ checks
         label: Run over the whole site after every deploy; one failure turns it red
     highlights:
       - title: Ask K-meow, get sources
@@ -277,7 +277,7 @@ works:
         alt: Co-author graph – Prof. Chiu at the centre, 18 collaborators around, coloured blocks for the papers they wrote together
     turn:
       title: Everyone can edit; nobody can break it
-      text: Members keep their own data file (JSON) and custom blocks. CI lets you change only your own files, caps JS and page size, and allows no outside resources; after each deploy, 42 checks run over all 66 pages – headers, structured data, links, icons – and any failure turns it red.
+      text: Members keep their own data file (JSON) and custom blocks. CI lets you change only your own files, caps JS and page size, and allows no outside resources; after each deploy, 40-plus checks run over all 66 pages – headers, structured data, links, icons – and any failure turns it red.
     myPart:
       - Founding member of the lab; led this redo of its website
   finctory:
