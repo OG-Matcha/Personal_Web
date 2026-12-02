@@ -375,7 +375,10 @@ function fromDesk() {
 // desk is not running (phones, reduced motion), and the drawer opens instead.
 let onScreen = null
 const screen = ref(null)
-const TALL = '(min-width: 900px) and (min-height: 560px) and (prefers-reduced-motion: no-preference)'
+// 480, not 560: a 1080p screen at 150% leaves Chrome about 560-600px of height,
+// less with a bookmarks or download bar, and those desktops got the phone layout
+// (2026-12-02). Phones held sideways that are 900px wide stay under it (932x430).
+const TALL = '(min-width: 900px) and (min-height: 480px) and (prefers-reduced-motion: no-preference)'
 const scr = ref(null)
 let backTimer = 0
 // Which thing was picked up last: a window shrunk below the 3D desk puts it
@@ -1645,7 +1648,7 @@ async function start(small = false) {
    the still filled the first screen and the name started at its foot (y=728
    of 900), the role lines below the fold. A wide band of the room instead,
    so the name, thesis and roles are all in the first screen. */
-@media (min-width: 900px) and (prefers-reduced-motion: reduce), (min-width: 900px) and (max-height: 559.98px) {
+@media (min-width: 900px) and (prefers-reduced-motion: reduce), (min-width: 900px) and (max-height: 479.98px) {
   .dk-poster img {
     aspect-ratio: auto;
     height: 52svh;
@@ -1880,7 +1883,7 @@ async function start(small = false) {
 
 /* Where the tour is the page (reduced motion, or a window too short for the
    walk), the name above it starts on the same left edge as the cards. */
-@media (min-width: 900px) and (prefers-reduced-motion: reduce), (min-width: 900px) and (max-height: 559.98px) {
+@media (min-width: 900px) and (prefers-reduced-motion: reduce), (min-width: 900px) and (max-height: 479.98px) {
   .dk-caps {
     max-width: var(--page-w);
     margin-inline: auto;
@@ -1969,7 +1972,7 @@ async function start(small = false) {
   display: none;
 }
 
-@media (min-width: 900px) and (min-height: 560px) and (prefers-reduced-motion: no-preference) {
+@media (min-width: 900px) and (min-height: 480px) and (prefers-reduced-motion: no-preference) {
   .dk-stills {
     display: block;
     position: absolute;
@@ -2208,6 +2211,23 @@ async function start(small = false) {
   @media (min-width: 2200px) and (min-height: 1100px) {
     .dk-cap--hero {
       zoom: 1.5;
+    }
+  }
+
+  /* A short window (a 1080p screen at 150%, 480-600px tall): with the usual
+     gaps the skip link sat on the bottom edge at 500px and below it at 480. */
+  @media (max-height: 599.98px) {
+    .dk-cap--hero {
+      top: calc(var(--header-h) + var(--sp-4));
+    }
+
+    .dk-cap--hero .dk-hint {
+      margin-top: var(--sp-4);
+    }
+
+    .dk-cap--hero .dk-hint::after {
+      height: 1.5rem;
+      margin-top: var(--sp-2);
     }
   }
 
