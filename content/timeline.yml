@@ -17,6 +17,15 @@
 # evidence: 得獎公告 / repo / DOI 的 URL。null 代表還沒補。
 # -----------------------------------------------------------------------------
 
+- date: 2026-12
+  kind: role
+  lane: practice
+  title: AI郵報 OPEN LAB 2026 社群夥伴（Community Partner）
+  org: AI郵報 · 台北瓶蓋工廠
+  detail: 受邀以社群夥伴身分出席，整理全天 10 場議程的現場筆記（雲地混合 AI 路由、Edge AI、AI 自媒體變現、Live Coding 與 AI Build Challenge 決賽）
+  # 筆記 PDF 之後放上站再補 evidence
+  evidence: null
+
 - date: 2026-11
   kind: award
   lane: contest

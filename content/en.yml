@@ -382,6 +382,10 @@ alsoBuilt:
     line: Taipei–New Taipei Coding Festival hackathon entry, extending the open-source city dashboard with new visualisations.
 
 timeline:
+  '2026-12 AI郵報 OPEN LAB 2026 社群夥伴（Community Partner）':
+    title: Community Partner, AI Post (AI郵報) OPEN LAB 2026
+    org: AI Post · Bottle Cap Factory, Taipei
+    detail: Invited as a community partner; wrote up field notes on all 10 sessions of the day – hybrid cloud/on-prem AI routing, edge AI, creator monetisation with AI, live coding and the AI Build Challenge final.
   '2026-11 2026 臺北秋季程式設計節 城市通微服務大黑客松 - 佳作':
     title: 2026 Taipei Autumn Coding Festival, Town Pass Microservice Hackathon – Honourable Mention
     org: Department of Information Technology, Taipei City Government
