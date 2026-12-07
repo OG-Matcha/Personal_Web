@@ -621,7 +621,7 @@ async function send() {
 /* The address is what this page is for: set like the homepage note's (display
    face, underlined) and large. On one line the 18rem note held it at 12px, the
    smallest type there; now it may break before the @, never elsewhere, so
-   each half can be read whole ("jushenhuang.jason" / "@gmail.com"). */
+   each half can be read whole ("jason" / "@ogmatcha.com"). */
 .ct-mail a span {
   white-space: nowrap;
 }

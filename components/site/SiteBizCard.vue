@@ -30,7 +30,7 @@
           <p class="bc-name" lang="zh-Hant">黃鉅燊</p>
           <p class="bc-name-en">Huang, Ju-Shen</p>
         </div>
-        <p class="bc-foot"><span>jushenhuang.jason@gmail.com</span><span>finctory.com</span></p>
+        <p class="bc-foot"><span>jason@ogmatcha.com</span><span>finctory.com</span></p>
       </div>
 
       <div class="bc-face bc-back" :aria-hidden="back ? 'false' : 'true'">

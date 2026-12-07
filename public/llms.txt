@@ -9,7 +9,7 @@ The site is in Traditional Chinese at https://www.ogmatcha.com/ with an English 
 - [Home](https://www.ogmatcha.com/en/): who he is, selected work, skills and the recent record
 - [Work](https://www.ogmatcha.com/en/portfolio/): every product and project in one list
 - [Résumé](https://www.ogmatcha.com/en/resume/): the full timeline (awards, grants, roles, education) and the CV as PDF
-- [Contact](https://www.ogmatcha.com/en/contact/): a message form; email jushenhuang.jason@gmail.com
+- [Contact](https://www.ogmatcha.com/en/contact/): a message form; email jason@ogmatcha.com
 
 ## Products (live)
 
