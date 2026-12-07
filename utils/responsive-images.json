@@ -195,6 +195,20 @@
    "/images/event-ryla-camp.webp"
   ]
  ],
+ "/images/event-ryla-me.webp": [
+  [
+   800,
+   "/images/event-ryla-me-800w.webp"
+  ],
+  [
+   1200,
+   "/images/event-ryla-me-1200w.webp"
+  ],
+  [
+   1600,
+   "/images/event-ryla-me.webp"
+  ]
+ ],
  "/images/event-ryla-svri.webp": [
   [
    800,
@@ -231,6 +245,16 @@
   [
    1535,
    "/images/event-stp26-award.webp"
+  ]
+ ],
+ "/images/event-stp26-hq.webp": [
+  [
+   800,
+   "/images/event-stp26-hq-800w.webp"
+  ],
+  [
+   1477,
+   "/images/event-stp26-hq.webp"
   ]
  ],
  "/images/finctory-site.webp": [

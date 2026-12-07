@@ -596,6 +596,7 @@ events:
       - I set up the scoping meetings with the company mentors; the team built the first version of all three features on the company’s own UpGPT/UpAgent.
     result: 3rd place, project competition, 6 June 2026
     photos:
+      - alt: Presenting the final report at Grape King Bio’s Pingzhen headquarters, the team with the company mentors
       - alt: The STP Cohort 26 project competition awards, the Grape King Bio team on stage with third place
       - alt: "Architecture: a sales question goes through UpAgent to RAG and NL2SQL, and comes back as sales copy, a comparison table or a weekly digest"
   ryla-2025:
@@ -609,5 +610,6 @@ events:
       - I built the app prototype (Nuxt).
     result: Certificate of completion from Rotary District 3482; entrepreneurship-camp certificate co-signed by the Silicon Valley Research Institute (SVRI)
     photos:
+      - alt: A session at the camp
       - alt: The RYLA 2024–25 group photo, participants and Rotarians
       - alt: The RYLA Entrepreneurship Camp certificate, signed by the District 3482 RYLA chair and the SVRI board chair
