@@ -1,0 +1,69 @@
+# -----------------------------------------------------------------------------
+# 活動紀錄：/events/。年表（timeline.yml）只寫一行；這裡寫我在那場做了什麼，附照片和證明。
+# 每一筆都要有 date；身分照主辦方的叫法。英文在 en.yml 的 events，以 id 對應。
+# 照片只用會場、投影片、台上合照和證書：不放其他學員的近照。
+# -----------------------------------------------------------------------------
+
+- id: openlab-2026
+  date: 2026-12
+  when: 2026-12-05
+  title: AI郵報 OPEN LAB 2026
+  role: 社群夥伴（Community Partner）
+  place: 台北瓶蓋工廠
+  summary: >-
+    AI郵報的年度實體活動，一整天十場分享，從讀者調查、雲地混合的 AI Agent 路由，
+    到 Edge AI、AI 自媒體變現，晚上是 Live Coding 演出和 AI Build Challenge 決賽。
+    我以社群夥伴身分受邀出席。
+  did:
+    - 把全天議程對照投影片和錄音，整理成一份 10 頁的現場筆記。
+    - 雲端還是地端那幾場，和我在實驗室用 DGX Spark 跑地端模型的實測對照著聽。
+    - 用當天拍的素材做了 IG 輪播、LinkedIn 文件和一支 Reel，圖卡和影片都用程式產生。
+  photos:
+    - src: /images/event-openlab-stage.webp
+      alt: OPEN LAB 2026 主舞台，台下坐滿觀眾
+    - src: /images/event-openlab-routing.webp
+      alt: 投影片「路由可以看哪些條件？」：難度、模態、內容敏感度、成本、延遲、可用性
+    - src: /images/event-openlab-livecoding.webp
+      alt: Live Coding 演出，大螢幕上是即時寫出的程式和黑白流體視覺
+
+- id: stp26
+  date: 2026-08
+  when: 2026-03 – 2026-08
+  title: STP 種子人才培訓計畫 第 26 屆
+  role: 學員（葡萄王生技組）
+  place: 企業專案：葡萄王生技
+  summary: >-
+    六個月的企業專案培訓。十個不同學校、科系的學員一組，替葡萄王生技的代工業務部門
+    解決一個真實問題：業務要回答客戶時，研發資料散在各處，得一再回頭問研發部。
+  did:
+    - 負責技術架構規劃和簡報的技術內容。
+    - 提出「葡萄王 GPT 業務即戰引擎」：把研發文獻轉成 B2B 銷售話術、用自然語言跨產品比較功效（RAG 加 NL2SQL）、每週推播保健新知。
+    - 安排和企業導師的專案對焦會議；團隊在葡萄王內部的 UpGPT／UpAgent 上完成三個功能的初步架構。
+  result: 2026-06-06 專案競賽第三名
+  photos:
+    - src: /images/event-stp26-award.webp
+      alt: STP 第 26 屆專案競賽頒獎，葡萄王生技組上台領第三名
+    - src: /images/event-stp26-arch.webp
+      fit: contain
+      alt: 系統架構圖：業務提問經 UpAgent 分流到 RAG 和 NL2SQL，產出銷售話術、跨品比較表和每週素材摘要
+
+- id: ryla-2025
+  date: 2025-01
+  when: 2025-01 – 2025-03
+  title: RYLA 扶輪青年領袖獎研習營
+  role: 學員
+  place: 國際扶輪 3482 地區 2024-25 年度
+  summary: >-
+    主題是「超越生成式 AI 的領袖魅力」。三天兩夜的營隊之後分組創業，接著六週業師輔導，
+    最後在 2025-03-09 的創新創業大賞決賽上台提案。培訓時數 70 小時。
+  did:
+    - 第 8 組「LOVA」：給女性的探索社群 App。
+    - 我負責 App 雛形開發（Nuxt）。
+  result: 國際扶輪 3482 地區結業證書；與 Silicon Valley Research Institute（SVRI）聯名的創業營結業證書
+  proof: /proof/rotary-3482-2025-ryla.webp
+  photos:
+    - src: /images/event-ryla-camp.webp
+      alt: RYLA 2024-25 全體學員與扶輪社友大合照
+    - src: /images/event-ryla-svri.webp
+      fit: contain
+      alt: RYLA Entrepreneurship Camp 結業證書，由扶輪 3482 地區 RYLA 主委與 SVRI 董事會主席簽名

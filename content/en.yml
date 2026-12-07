@@ -572,3 +572,46 @@ timeline:
   '2022-09 入學 國立中央大學 資訊管理學系':
     title: Entered Information Management, National Central University
     detail: Later completed the credit programs in Cross-domain Applications of AI and in Business Intelligence & Analytics
+
+# /en/events/ - keyed by the id in content/events.yml.
+events:
+  openlab-2026:
+    title: AI Post (AI郵報) OPEN LAB 2026
+    role: Community Partner
+    place: Bottle Cap Factory, Taipei
+    summary: AI Post’s yearly in-person day – ten talks, from the reader survey and routing AI agents between cloud and on-prem models to edge AI and making a living as an AI creator, then a live-coding set and the AI Build Challenge final in the evening. I was invited as a community partner.
+    did:
+      - Wrote up the whole day as ten pages of field notes, checked against the slides and my recordings.
+      - Listened to the cloud-versus-on-prem talks against my own tests of local models on the lab’s DGX Spark.
+      - Turned the day’s footage into an Instagram carousel, a LinkedIn document and a Reel, with the cards and the video generated in code.
+    photos:
+      - alt: The OPEN LAB 2026 main stage with a full audience
+      - alt: "Slide: what can routing look at? Difficulty, modality, sensitivity, cost, latency, availability"
+      - alt: The live-coding set, code written live on the big screen beside black-and-white fluid visuals
+  stp26:
+    title: STP Seed Talent Program, Cohort 26
+    role: Trainee (Grape King Bio team)
+    place: "Company project: Grape King Bio"
+    when: March – August 2026
+    summary: Six months of training around a real company project. Ten students from different universities and majors, one problem from Grape King Bio’s OEM/ODM sales unit – to answer a client, sales had to keep going back to R&D because the research data sat in too many places.
+    did:
+      - I planned the technical architecture and wrote the technical half of the deck.
+      - We proposed a “GPT sales engine” – turning R&D papers into B2B sales copy, comparing product efficacy in plain language (RAG + NL2SQL), and a weekly digest of new health-supplement research.
+      - I set up the scoping meetings with the company mentors; the team built the first version of all three features on the company’s own UpGPT/UpAgent.
+    result: 3rd place, project competition, 6 June 2026
+    photos:
+      - alt: The STP Cohort 26 project competition awards, the Grape King Bio team on stage with third place
+      - alt: "Architecture: a sales question goes through UpAgent to RAG and NL2SQL, and comes back as sales copy, a comparison table or a weekly digest"
+  ryla-2025:
+    title: RYLA (Rotary Youth Leadership Awards)
+    role: Participant
+    place: Rotary District 3482, 2024–25
+    when: January – March 2025
+    summary: Themed “Leadership beyond generative AI”. A three-day, two-night camp, then teams formed startups, six weeks of mentorship, and a final pitch at the innovation and startup final on 9 March 2025. 70 training hours.
+    did:
+      - "Team 8: LOVA, an exploration community app for women."
+      - I built the app prototype (Nuxt).
+    result: Certificate of completion from Rotary District 3482; entrepreneurship-camp certificate co-signed by the Silicon Valley Research Institute (SVRI)
+    photos:
+      - alt: The RYLA 2024–25 group photo, participants and Rotarians
+      - alt: The RYLA Entrepreneurship Camp certificate, signed by the District 3482 RYLA chair and the SVRI board chair

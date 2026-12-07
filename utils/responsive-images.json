@@ -139,6 +139,100 @@
    "/images/cowofanswer-3.png"
   ]
  ],
+ "/images/event-openlab-livecoding.webp": [
+  [
+   800,
+   "/images/event-openlab-livecoding-800w.webp"
+  ],
+  [
+   1200,
+   "/images/event-openlab-livecoding-1200w.webp"
+  ],
+  [
+   1600,
+   "/images/event-openlab-livecoding.webp"
+  ]
+ ],
+ "/images/event-openlab-routing.webp": [
+  [
+   800,
+   "/images/event-openlab-routing-800w.webp"
+  ],
+  [
+   1200,
+   "/images/event-openlab-routing-1200w.webp"
+  ],
+  [
+   1600,
+   "/images/event-openlab-routing.webp"
+  ]
+ ],
+ "/images/event-openlab-stage.webp": [
+  [
+   800,
+   "/images/event-openlab-stage-800w.webp"
+  ],
+  [
+   1200,
+   "/images/event-openlab-stage-1200w.webp"
+  ],
+  [
+   1600,
+   "/images/event-openlab-stage.webp"
+  ]
+ ],
+ "/images/event-ryla-camp.webp": [
+  [
+   800,
+   "/images/event-ryla-camp-800w.webp"
+  ],
+  [
+   1200,
+   "/images/event-ryla-camp-1200w.webp"
+  ],
+  [
+   1600,
+   "/images/event-ryla-camp.webp"
+  ]
+ ],
+ "/images/event-ryla-svri.webp": [
+  [
+   800,
+   "/images/event-ryla-svri-800w.webp"
+  ],
+  [
+   1498,
+   "/images/event-ryla-svri.webp"
+  ]
+ ],
+ "/images/event-stp26-arch.webp": [
+  [
+   800,
+   "/images/event-stp26-arch-800w.webp"
+  ],
+  [
+   1200,
+   "/images/event-stp26-arch-1200w.webp"
+  ],
+  [
+   1600,
+   "/images/event-stp26-arch.webp"
+  ]
+ ],
+ "/images/event-stp26-award.webp": [
+  [
+   800,
+   "/images/event-stp26-award-800w.webp"
+  ],
+  [
+   1200,
+   "/images/event-stp26-award-1200w.webp"
+  ],
+  [
+   1535,
+   "/images/event-stp26-award.webp"
+  ]
+ ],
  "/images/finctory-site.webp": [
   [
    800,

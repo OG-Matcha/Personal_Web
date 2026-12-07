@@ -15,6 +15,9 @@
           <NuxtLink :to="en ? '/en/resume/' : '/resume/'">{{ en ? 'Résumé' : '履歷' }}</NuxtLink>
         </li>
         <li>
+          <NuxtLink :to="en ? '/en/events/' : '/events/'">{{ en ? 'Events' : '活動紀錄' }}</NuxtLink>
+        </li>
+        <li>
           <NuxtLink :to="en ? '/en/contact/' : '/contact/'">{{ en ? 'Contact' : '聯絡' }}</NuxtLink>
         </li>
         <li v-for="l in links" :key="l.label">

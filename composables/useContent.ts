@@ -8,6 +8,7 @@ import skills from '~/content/skills.yml'
 import alsoBuilt from '~/content/also-built.yml'
 import en from '~/content/en.yml'
 import beatsRaw from '~/content/beats.yml'
+import eventsRaw from '~/content/events.yml'
 
 import osave from '~/content/work/osave.yml'
 import phishforge from '~/content/work/phishforge.yml'
@@ -222,6 +223,7 @@ export function useContent() {
     works,
     cases,
     beats,
+    events: (eventsRaw as any[]).map((e) => ({ ...e, date: normaliseDate(e.date), when: String(e.when instanceof Date ? e.when.toISOString().slice(0, 10) : e.when) })),
   }
 }
 
