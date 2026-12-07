@@ -1,7 +1,7 @@
 <template>
   <div>
     <p class="print-only">{{ t.printNote }} https://www.ogmatcha.com{{ cv.mine }}</p>
-    <Station id="record" wide :title="t.title" :lede="t.lede" heading-tag="h1">
+    <Station id="record" wide :title="t.title" heading-tag="h1">
       <template #meta>
         <!-- What a recruiter looks for first: what he is doing now, and where the stack is.
              Same four roles as the homepage's "Now"; they were only in the FAQ at the foot. -->
@@ -92,7 +92,6 @@ const t = computed(() =>
   locale.value === 'en'
     ? {
         title: 'Résumé',
-        lede: `The full record: ${timeline.length} entries, newest first. Data as of ${formatDate(site.asOf)}. Every entry is dated; each links to its source where one exists: an announcement, the product site or its code.`,
         awards: 'Awards',
         top: 'Top prizes',
         grants: 'NSTC undergrad grants',
@@ -113,7 +112,6 @@ const t = computed(() =>
       }
     : {
         title: '履歷',
-        lede: `完整年表，${timeline.length} 筆紀錄，逆時序。資料截至 ${formatDate(site.asOf)}。每一筆都有日期，有來源的附上連結：公告、官網或原始碼。`,
         awards: '競賽獎項',
         top: '全國首獎',
         grants: '國科會大專生計畫',
