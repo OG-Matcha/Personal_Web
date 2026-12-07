@@ -382,6 +382,18 @@ alsoBuilt:
     line: Taipei–New Taipei Coding Festival hackathon entry, extending the open-source city dashboard with new visualisations.
 
 timeline:
+  '2026-08 STP 種子人才培訓計畫 第 26 屆 學員（葡萄王生技組）':
+    title: Trainee, STP Seed Talent Program, Cohort 26 (Grape King Bio team)
+    org: STP Seed Talent Program × Grape King Bio
+    detail: Six months of company-project training. On a ten-person cross-university team I planned the technical architecture and wrote the technical half of the deck. We proposed a “GPT sales engine” for the OEM/ODM sales unit – turning R&D papers into B2B sales copy, comparing product efficacy across the catalogue (RAG + NL2SQL), and a weekly digest of new health-supplement research.
+  '2026-06 STP 種子人才培訓計畫 第 26 屆 專案競賽 - 第三名':
+    title: STP Seed Talent Program Cohort 26 Project Competition – 3rd place
+    org: STP Seed Talent Program
+    note: World Café pitch competition; Grape King Bio team, “GPT sales engine”
+  '2025-01 國際扶輪 3482 地區 2024-25 年度 RYLA 扶輪青年領袖獎研習營 學員':
+    title: Participant, RYLA (Rotary Youth Leadership Awards), Rotary District 3482, 2024–25
+    org: Rotary International District 3482
+    detail: Themed “Leadership beyond generative AI”. A three-day camp (17–19 January 2025) followed by about two months building a startup in teams; Team 8’s LOVA, an exploration community app for women, pitched at the innovation and startup final on 9 March 2025.
   '2026-12 AI郵報 OPEN LAB 2026 社群夥伴（Community Partner）':
     title: Community Partner, AI Post (AI郵報) OPEN LAB 2026
     org: AI Post · Bottle Cap Factory, Taipei

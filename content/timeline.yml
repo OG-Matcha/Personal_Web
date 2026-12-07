@@ -43,6 +43,17 @@
   # 實驗室網站上的成員頁（ifalab-ncu.com），兩個站互相連結
   evidence: https://ifalab-ncu.com/zh-tw/members/ju-shen-huang/
 
+- date: 2026-08
+  kind: role
+  lane: practice
+  title: STP 種子人才培訓計畫 第 26 屆 學員（葡萄王生技組）
+  org: STP 種子人才培訓計畫 × 葡萄王生技
+  period: 2026-03 - 2026-08
+  detail: >-
+    六個月企業專案培訓，十人跨校小組，負責技術架構規劃與簡報技術內容。替代工業務部門提出「葡萄王 GPT 業務即戰引擎」：
+    把研發文獻轉成 B2B 銷售話術、跨產品功效比較（RAG + NL2SQL）、保健新知每週推播。
+  evidence: null
+
 - date: 2026-07
   kind: role
   lane: venture
@@ -55,6 +66,14 @@
     四通路訊息中心、規則化回覆引擎、資源排程與客戶狀態流，從對話引擎到資料庫、
     從串接到雲端部署一人做完。與斐闊為各自獨立的兩間公司。
   evidence: https://medalink.ai/
+
+- date: 2026-06
+  kind: award
+  lane: contest
+  title: STP 種子人才培訓計畫 第 26 屆 專案競賽 - 第三名
+  org: STP 種子人才培訓計畫
+  note: World Café 提案競賽；葡萄王生技組「GPT 業務即戰引擎」
+  evidence: null
 
 - date: 2026-06
   kind: education
@@ -261,6 +280,17 @@
   note: 以 Finctory 產品「找好康 SurPrice」參賽
   # 主辦方得獎名單：數位＋組 銅獎「Finctory」
   evidence: https://iec2025.thu.edu.tw/2025%E8%87%BA%E7%81%A3%E6%95%B8%E5%89%B5%E5%A4%A7%E8%B3%9E%E5%BE%97%E7%8D%8E%E4%BD%9C%E5%93%81/
+
+- date: 2025-01
+  kind: role
+  lane: practice
+  title: 國際扶輪 3482 地區 2024-25 年度 RYLA 扶輪青年領袖獎研習營 學員
+  org: 國際扶輪 3482 地區
+  period: 2025-01 - 2025-03
+  detail: >-
+    主題「超越生成式 AI 的領袖魅力」。三天營隊（2025-01-17 – 01-19）後組隊創業約兩個月，
+    第 8 組「LOVA」（女性探索社群 App）於 2025-03-09 創新創業大賞決賽發表。
+  evidence: null
 
 - date: 2024-12
   kind: award
