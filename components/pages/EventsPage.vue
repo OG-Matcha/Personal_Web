@@ -17,10 +17,12 @@
 
             <div class="ev-body">
               <p class="ev-summary">{{ keep(e.summary) }}</p>
+              <template v-if="e.did?.length">
               <h3 class="ev-did-h">{{ t.did }}</h3>
               <ul class="ev-did">
                 <li v-for="d in e.did" :key="d">{{ keep(d) }}</li>
               </ul>
+              </template>
               <p v-if="e.proof" class="ev-proof">
                 <a :href="e.proof" v-bind="linkAttrs(e.proof)">{{ t.proof }}&nbsp;→</a>
               </p>

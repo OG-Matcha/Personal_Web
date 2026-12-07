@@ -14,10 +14,6 @@
     AI郵報的年度實體活動，一整天十場分享，從讀者調查、雲地混合的 AI Agent 路由，
     到 Edge AI、AI 自媒體變現，晚上是 Live Coding 演出和 AI Build Challenge 決賽。
     我以社群夥伴身分受邀出席。
-  did:
-    - 把全天議程對照投影片和錄音，整理成一份 10 頁的現場筆記。
-    - 雲端還是地端那幾場，和我在實驗室用 DGX Spark 跑地端模型的實測對照著聽。
-    - 用當天拍的素材做了 IG 輪播、LinkedIn 文件和一支 Reel，圖卡和影片都用程式產生。
   photos:
     - src: /images/event-openlab-stage.webp
       alt: OPEN LAB 2026 主舞台，台下坐滿觀眾

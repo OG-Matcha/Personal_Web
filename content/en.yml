@@ -398,7 +398,7 @@ timeline:
   '2026-12 AI郵報 OPEN LAB 2026 社群夥伴（Community Partner）':
     title: Community Partner, AI Post (AI郵報) OPEN LAB 2026
     org: AI Post · Bottle Cap Factory, Taipei
-    detail: Invited as a community partner; wrote up field notes on all 10 sessions of the day – hybrid cloud/on-prem AI routing, edge AI, creator monetisation with AI, live coding and the AI Build Challenge final.
+    detail: Invited as a community partner
   '2026-11 2026 臺北秋季程式設計節 城市通微服務大黑客松 - 佳作':
     title: 2026 Taipei Autumn Coding Festival, Town Pass Microservice Hackathon – Honourable Mention
     org: Department of Information Technology, Taipei City Government
@@ -580,10 +580,6 @@ events:
     role: Community Partner
     place: Bottle Cap Factory, Taipei
     summary: AI Post’s yearly in-person day – ten talks, from the reader survey and routing AI agents between cloud and on-prem models to edge AI and making a living as an AI creator, then a live-coding set and the AI Build Challenge final in the evening. I was invited as a community partner.
-    did:
-      - Wrote up the whole day as ten pages of field notes, checked against the slides and my recordings.
-      - Listened to the cloud-versus-on-prem talks against my own tests of local models on the lab’s DGX Spark.
-      - Turned the day’s footage into an Instagram carousel, a LinkedIn document and a Reel, with the cards and the video generated in code.
     photos:
       - alt: The OPEN LAB 2026 main stage with a full audience
       - alt: "Slide: what can routing look at? Difficulty, modality, sensitivity, cost, latency, availability"
