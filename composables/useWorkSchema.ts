@@ -10,7 +10,7 @@ const NODE_TYPE: Record<string, Record<string, unknown>> = {
   // A product with an official site of its own: `url` is that site, so the product entity (and searches for its
   // name) belong there; this page stays the case study, linked to it by the WebPage's mainEntity.
   // (2026-12-08: /en/work/osave/ drew 109 impressions for "osave" at 8.6 and no clicks; MedaLink the same at 5.1.)
-  osave: { '@type': 'SoftwareApplication', applicationCategory: 'FinanceApplication', operatingSystem: 'iOS, Android', url: 'https://www.finctory.com/products/osave/' },
+  osave: { '@type': 'SoftwareApplication', applicationCategory: 'FinanceApplication', operatingSystem: 'iOS, Android', url: 'https://www.finctory.com/work/osave/' },
   medalink: { '@type': 'SoftwareApplication', applicationCategory: 'BusinessApplication', url: 'https://medalink.ai/' },
   phishforge: { '@type': 'CreativeWork', sourceOrganization: { '@id': ID.ncu } },
   // A four-person hackathon entry: he is one contributor, not its creator.

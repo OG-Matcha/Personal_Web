@@ -147,7 +147,7 @@ works:
   osave:
     title: oSave
     seoTitle: oSave case study (CTO, backend)
-    seoDescription: "Case study of oSave, the budgeting app I lead architecture and backend for as Finctory’s CTO. Get the app at finctory.com/products/osave (iOS, Android)."
+    seoDescription: "Case study of oSave, the budgeting app I lead architecture and backend for as Finctory’s CTO. Get the app at finctory.com/work/osave (iOS, Android)."
     role: CTO · architecture and backend
     org: Finctory
     status: Live
