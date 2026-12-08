@@ -27,10 +27,10 @@ screenshots: []
 tagline: 讓每一分錢都活得有意義的金融科技新創。
 # 搜尋結果用。Search Console：「斐闊有限公司」有曝光、沒點擊，舊描述裡沒有這個名稱。
 seoTitle: 斐闊有限公司 Finctory
-seoDescription: 斐闊有限公司（Finctory）是學生創業的金融科技公司：2024 年四月幾個還在念書的人組隊，2025 年完成登記，現在有四條產品線：財伴 oSave、找好康 SurPrice、淘換算和財伴 Podcast，競賽獎金與補助累計超過新台幣 100 萬元。黃鉅燊是共同創辦人暨技術長。
+seoDescription: 斐闊有限公司（Finctory）是學生創業的金融科技公司：2024 年四月幾個還在念書的人組隊，2025 年完成登記，做過四條產品線：財伴 oSave、找好康 SurPrice、淘換算和財伴 Podcast，競賽獎金與補助累計超過新台幣 100 萬元。黃鉅燊是共同創辦人暨技術長。
 summary: >-
   2024 年四月，幾個還在念書的人組了隊；兩年後，它是一間登記在案的公司，
-  有四條產品線：財伴 oSave、找好康 SurPrice、淘換算和財伴 Podcast。
+  做過四條產品線：財伴 oSave、找好康 SurPrice、淘換算和財伴 Podcast。
   我是共同創辦人兼技術長。
 
 outcomes:
@@ -42,7 +42,7 @@ outcomes:
 highlightsTitle: 產品
 highlights:
   - title: 財伴 oSave
-    text: 用會計邏輯記帳、算出財務健康分數的 App，已在 iOS 與 Android 上架。
+    text: 用會計邏輯記帳、算出財務健康分數的 App，在 iOS 與 Android 上架過，2026 年結案。
     shot: /images/osave-1.webp
     href: /work/osave/
   - title: 找好康 SurPrice

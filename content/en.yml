@@ -147,15 +147,15 @@ works:
   osave:
     title: oSave
     seoTitle: oSave case study (CTO, backend)
-    seoDescription: "Case study of oSave, the budgeting app I lead architecture and backend for as Finctory’s CTO. Get the app at finctory.com/work/osave (iOS, Android)."
+    seoDescription: "Case study of oSave, the budgeting app I led architecture and backend for as Finctory’s CTO. oSave was wound down in 2026; the notice and user support are at finctory.com/work/osave."
     role: CTO · architecture and backend
     org: Finctory
-    status: Live
+    status: Concluded
     tagline: A budgeting app that answers “am I actually financially healthy?”
     summary: Most budgeting apps only tell you where the money went. oSave keeps your books with accounting logic, works out six financial-health indicators, gives you a score every month, and tells you what pulled it down.
     outcomes:
       - value: iOS + Android
-        label: On both app stores
+        label: Shipped on both app stores
       - value: '{awards}'
         label: Competition awards
       - value: '{topPrizes}'
@@ -289,7 +289,7 @@ works:
     status: Operating
     tagline: A fintech startup making every dollar count.
     highlightsTitle: Products
-    summary: In April 2024 a few students formed a team; two years later it is a registered company with four product lines – oSave, SurPrice, Taobao Exchange and the oSave podcast. I am a co-founder and the CTO.
+    summary: In April 2024 a few students formed a team; two years later it is a registered company that has shipped four product lines – oSave, SurPrice, Taobao Exchange and the oSave podcast. I am a co-founder and the CTO.
     outcomes:
       - value: '4'
         label: Product lines
@@ -297,7 +297,7 @@ works:
         label: Competition prizes and grants
     highlights:
       - title: oSave
-        text: A budgeting app built on accounting logic that scores your financial health, live on iOS and Android.
+        text: A budgeting app built on accounting logic that scores your financial health; shipped on iOS and Android and wound down in 2026.
       - title: SurPrice
         text: A web app for deals across chains – every flyer’s offers on one page, each worked out to a unit price and the days left.
       - title: Taobao Exchange
