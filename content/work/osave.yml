@@ -19,7 +19,10 @@ period: { start: 2025-05, end: null } # 2025-05 pivot 定案；發票醫生自 2
 pivotedAt: 2025-05
 status: 已上線
 # 搜尋結果的摘要（Bing 建議 120–160 字）；頁面上的 summary 不變。
-seoDescription: 財伴 oSave：回答「我的財務到底健不健康」的記帳 App。大部分記帳 App 只告訴你錢花去哪；財伴用會計的方式記帳，算出六項財務健康指標，每個月給一個分數，也說得出是哪裡拉低了分數。iOS、Android 都已上架；黃鉅燊是斐闊技術長，負責系統架構與後端。
+# 2026-12-08：搜「osave」時英文版這頁 28 天 109 次曝光、0 點擊（排名 8.6），找 App 的人要的是官網。
+# 照 IFA Lab 的做法：標題寫明是作品紀錄，摘要第一句先指向官網，產品詞交給 finctory.com。
+seoTitle: 財伴 oSave 開發作品（技術長）
+seoDescription: 我在斐闊擔任技術長、負責系統架構與後端的作品紀錄；財伴 oSave 的官方介紹與下載在 finctory.com/products/osave/。財伴用會計的方式記帳，算出六項財務健康指標，每個月給一個分數，也說得出是哪裡拉低了分數；iOS、Android 都已上架。
 # 上架連結。App Store 的網址省略了中文 slug —— Apple 只用結尾的數字 ID 解析，
 # slug 只是給人看的，而 percent-encoded 的中文會讓這一行長到看不出是什麼。
 links:

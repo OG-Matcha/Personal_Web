@@ -7,8 +7,11 @@
 const SITE = 'https://www.ogmatcha.com'
 
 const NODE_TYPE: Record<string, Record<string, unknown>> = {
-  osave: { '@type': 'SoftwareApplication', applicationCategory: 'FinanceApplication', operatingSystem: 'iOS, Android' },
-  medalink: { '@type': 'SoftwareApplication', applicationCategory: 'BusinessApplication' },
+  // A product with an official site of its own: `url` is that site, so the product entity (and searches for its
+  // name) belong there; this page stays the case study, linked to it by the WebPage's mainEntity.
+  // (2026-12-08: /en/work/osave/ drew 109 impressions for "osave" at 8.6 and no clicks; MedaLink the same at 5.1.)
+  osave: { '@type': 'SoftwareApplication', applicationCategory: 'FinanceApplication', operatingSystem: 'iOS, Android', url: 'https://www.finctory.com/products/osave/' },
+  medalink: { '@type': 'SoftwareApplication', applicationCategory: 'BusinessApplication', url: 'https://medalink.ai/' },
   phishforge: { '@type': 'CreativeWork', sourceOrganization: { '@id': ID.ncu } },
   // A four-person hackathon entry: he is one contributor, not its creator.
   catalyst: { '@type': 'CreativeWork', award: '6th TSMC IT CareerHack, AI Ops track, 1st place (2025)', team: true },
@@ -49,14 +52,14 @@ export function workSchema(zh: any, opts: { lang: 'zh' | 'en'; name: string; des
     name: opts.name,
     ...(zh.titleEn ? { alternateName: opts.lang === 'en' ? zh.title : zh.titleEn } : {}),
     description: opts.description,
-    url,
+    url: (base.url as string) ?? url,
     ...translation,
     // finctory.yml has `cover: null`; an unguarded spread would emit "image": null.
     ...(zh.cover ? { image: `${SITE}${zh.cover}` } : {}),
     ...(zh.period?.start ? { datePublished: String(zh.period.start) } : {}),
     ...(base['@type'] === 'Organization' ? { founder: { '@id': ID.person } } : team ? { contributor: { '@id': ID.person } } : { creator: { '@id': ID.person } }),
     ...(install.length && /Application$/.test(base['@type'] as string) ? { installUrl: install } : {}),
-    ...(site.length && base['@type'] !== 'Organization' ? { sameAs: site } : {}),
+    ...(site.filter((h: string) => h !== base.url).length && base['@type'] !== 'Organization' ? { sameAs: site.filter((h: string) => h !== base.url) } : {}),
   }
   const en = opts.lang === 'en'
   const crumbs = {

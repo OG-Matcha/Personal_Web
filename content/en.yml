@@ -146,7 +146,8 @@ works:
       - Took it through Chrome Web Store review, and still maintain it
   osave:
     title: oSave
-    seoDescription: "oSave is a budgeting app that scores your financial health, on iOS and Android. Built at Finctory; Ju-Shen Huang leads its architecture and backend."
+    seoTitle: oSave case study (CTO, backend)
+    seoDescription: "Case study of oSave, the budgeting app I lead architecture and backend for as Finctory’s CTO. Get the app at finctory.com/products/osave (iOS, Android)."
     role: CTO · architecture and backend
     org: Finctory
     status: Live
@@ -317,7 +318,8 @@ works:
         value: '4'
   medalink:
     title: MedaLink
-    seoDescription: "MedaLink is an AI front desk for clinics: four messaging channels in one inbox, replies, scheduling and follow-ups. Co-founded and built by Ju-Shen Huang."
+    seoTitle: MedaLink case study (co-founder)
+    seoDescription: "Case study of MedaLink, the AI front desk for clinics I co-founded and build; the product site is medalink.ai. Replies, scheduling and follow-ups in one inbox."
     role: Co-founder · Forward-Deployed Engineer
     org: MedaLink Marketing Technology Co., Ltd.
     status: Live

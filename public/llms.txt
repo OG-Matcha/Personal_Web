@@ -13,11 +13,13 @@ The site is in Traditional Chinese at https://www.ogmatcha.com/ with an English 
 
 ## Products (live)
 
-- [oSave 財伴](https://www.ogmatcha.com/en/work/osave/): budgeting app that scores your financial health, on iOS and Android. Role: CTO, architecture and backend (Finctory)
-- [MedaLink 醫數行銷](https://www.ogmatcha.com/en/work/medalink/): AI front desk for clinics; four messaging channels in one inbox, replies, scheduling and follow-ups. Role: co-founder, forward-deployed engineer
-- [SurPrice 找好康](https://www.ogmatcha.com/en/work/surprice/): deals across Taiwan's supermarkets, hypermarkets, drugstores and convenience stores, in the browser. Role: CTO, lead developer (Finctory)
-- [Taobao Exchange 淘換算](https://www.ogmatcha.com/en/work/taobao/): Chrome extension showing New Taiwan dollar prices next to RMB on Taobao and Tmall. Role: solo developer (Finctory)
-- [Finctory 斐闊](https://www.ogmatcha.com/en/work/finctory/): the student-founded fintech company behind oSave, SurPrice and Taobao Exchange. Role: co-founder, CTO
+Each link below is Ju-Shen Huang's case study of the product; for the product itself (downloads and support) use its official site, named after the role.
+
+- [oSave 財伴](https://www.ogmatcha.com/en/work/osave/): budgeting app that scores your financial health, on iOS and Android. Role: CTO, architecture and backend (Finctory). Official site and downloads: https://www.finctory.com/products/osave/
+- [MedaLink 醫數行銷](https://www.ogmatcha.com/en/work/medalink/): AI front desk for clinics; four messaging channels in one inbox, replies, scheduling and follow-ups. Role: co-founder, forward-deployed engineer. Official site: https://medalink.ai/
+- [SurPrice 找好康](https://www.ogmatcha.com/en/work/surprice/): deals across Taiwan's supermarkets, hypermarkets, drugstores and convenience stores, in the browser. Role: CTO, lead developer (Finctory). Open it: https://surprice-web.finctory.com/
+- [Taobao Exchange 淘換算](https://www.ogmatcha.com/en/work/taobao/): Chrome extension showing New Taiwan dollar prices next to RMB on Taobao and Tmall. Role: solo developer (Finctory). Chrome Web Store: https://chromewebstore.google.com/detail/neikbgpobachnkgcefcmedgojmedbfmk
+- [Finctory 斐闊](https://www.ogmatcha.com/en/work/finctory/): the student-founded fintech company behind oSave, SurPrice and Taobao Exchange. Role: co-founder, CTO. Official site: https://www.finctory.com/
 - [Oshi Board 推し看板](https://oshi.ogmatcha.com/): anime pop-up shops, exhibitions, doujin markets and collab cafés in Taiwan and Japan on one page, updated every morning. Role: solo developer
 
 ## Research and past projects
