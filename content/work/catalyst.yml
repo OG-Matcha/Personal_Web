@@ -18,6 +18,8 @@ org: 第六屆台積電校園黑客松（TSMC IT CareerHack）
 orgUrl: null
 period: { start: 2025-02, end: 2025-02 }
 status: 競賽作品
+# 搜尋結果的標題：有人用「台積 it」找到這頁（GSC 11/10–12/07），原標題只有「Catalyst」，看不出是台積電黑客松的作品。
+seoTitle: Catalyst：台積電 IT CareerHack AI 維運組第一名
 seoDescription: Catalyst：第六屆台積電校園黑客松 AI 維運懶人包組第一名。給一段要換版本、換語言、改效能或修錯誤的程式，一組各有分工的 AI agent 先釐清需求、排好計畫，再寫程式、在 Docker 容器裡編譯執行、產生並跑測試，最後部署上線。黃鉅燊在隊上負責介面設計。
 
 cover: /images/catalyst-deploy.webp

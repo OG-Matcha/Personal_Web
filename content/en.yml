@@ -118,6 +118,7 @@ works:
         value: '{awards}'
   taobao:
     title: Taobao Exchange
+    seoTitle: "Taobao Exchange: Taobao prices in NT$, a Chrome extension"
     seoDescription: "Taobao Exchange is a Chrome extension that shows New Taiwan dollar prices right next to RMB on Taobao and Tmall. Built solo by Ju-Shen Huang."
     role: Solo developer
     org: Finctory
@@ -189,6 +190,7 @@ works:
         value: '{awards}'
   phishforge:
     title: PhishForge
+    seoTitle: "PhishForge: AI phishing drills tailored to each department"
     seoDescription: "PhishForge has AI write phishing emails tailored to each department, then reports who opened, clicked and submitted. Ju-Shen Huang built backend and AI."
     role: Backend · AI engineering
     org: Department of Information Management, National Central University (NSTC undergraduate research grant, 2024)
@@ -218,6 +220,7 @@ works:
         value: Awarded 2024, completed
   catalyst:
     title: Catalyst
+    seoTitle: "Catalyst: TSMC IT CareerHack 2025, AI Ops track 1st place"
     seoDescription: "Catalyst won 1st place at TSMC IT CareerHack 2025: AI agents fix or convert code, test it in a container and deploy it. Ju-Shen Huang designed the UI."
     role: UI design
     org: TSMC IT CareerHack (6th edition)
