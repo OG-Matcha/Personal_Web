@@ -4,6 +4,10 @@
  *   node scripts/gsc.mjs sites                 which properties the key can see
  *   node scripts/gsc.mjs queries [days]        top queries: clicks, impressions, CTR, position
  *   node scripts/gsc.mjs pages [days]          the same, per page
+ *   node scripts/gsc.mjs ai-pages [days] [back] per page: all search vs generative AI (AI Overviews, AI Mode,
+ *                                              Discover AI features), with the AI share of clicks and impressions;
+ *                                              back shifts the window into the past (ai-pages 28 28 = the 28 days before)
+ *   node scripts/gsc.mjs ai-queries [days]     same as ai-pages: the generativeAi scope cannot be grouped by query
  *   node scripts/gsc.mjs inspect [url ...]     index status of each URL (default: every page in the sitemap)
  *   node scripts/gsc.mjs sitemaps              sitemaps Google has, when it last read them, and errors
  *   node scripts/gsc.mjs submit                resubmit /sitemap.xml (writes need a full user)
@@ -56,20 +60,49 @@ async function api(tok, url, body, method) {
 
 const day = (d) => new Date(Date.now() - d * 864e5).toISOString().slice(0, 10)
 
-async function analytics(tok, dim, days) {
+const pct = (n, d) => (d ? ((n / d) * 100).toFixed(1) : '—').padStart(5) + (d ? '%' : ' ')
+
+async function query(tok, body) {
+  const j = await api(tok, `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(SITE)}/searchAnalytics/query`, body)
+  return j.rows ?? []
+}
+
+// scope: 'overall' (all search, the default) or 'generativeAi' (AI Overviews, AI Mode and Discover AI
+// features; data from 2026-05-18, no position, and Google refuses to group it by query).
+async function analytics(tok, dim, days, scope = 'overall') {
   // Search Console data lags about two days; end there so the last days are not falsely empty.
-  const j = await api(tok, `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(SITE)}/searchAnalytics/query`, {
-    startDate: day(days + 2),
-    endDate: day(2),
-    dimensions: [dim],
-    rowLimit: 100,
-  })
-  const rows = j.rows ?? []
-  console.log(`${dim} · ${day(days + 2)} → ${day(2)} · ${rows.length} rows`)
+  const rows = await query(tok, { startDate: day(days + 2), endDate: day(2), dimensions: [dim], rowLimit: 100, scope })
+  console.log(`${dim} · ${scope} · ${day(days + 2)} → ${day(2)} · ${rows.length} rows`)
   console.log('clicks  impr    ctr     pos    ' + dim)
   for (const r of rows) {
     console.log(
-      `${String(r.clicks).padEnd(8)}${String(r.impressions).padEnd(8)}${(r.ctr * 100).toFixed(1).padStart(5)}%  ${r.position.toFixed(1).padStart(5)}  ${r.keys[0]}`
+      `${String(r.clicks).padEnd(8)}${String(r.impressions).padEnd(8)}${pct(r.clicks, r.impressions)}  ${(r.position?.toFixed(1) ?? '—').padStart(5)}  ${r.keys[0]}`
+    )
+  }
+}
+
+async function aiPages(tok, days, back = 0) {
+  const range = { startDate: day(days + 1 + back), endDate: day(2 + back) } // exactly `days` days, so back = days does not overlap
+  const [allTot, aiTot, all, ai] = await Promise.all([
+    query(tok, { ...range, scope: 'overall' }),
+    query(tok, { ...range, scope: 'generativeAi' }),
+    query(tok, { ...range, dimensions: ['page'], rowLimit: 1000, scope: 'overall' }),
+    query(tok, { ...range, dimensions: ['page'], rowLimit: 1000, scope: 'generativeAi' }),
+  ])
+  const a = allTot[0] ?? { clicks: 0, impressions: 0 }
+  const g = aiTot[0] ?? { clicks: 0, impressions: 0 }
+  console.log(`AI traffic · ${SITE} · ${range.startDate} → ${range.endDate}`)
+  if (!g.impressions) {
+    console.log('no generative AI impressions in this period')
+    return
+  }
+  console.log(`total   AI clicks ${g.clicks}  AI impr ${g.impressions}  AI CTR ${pct(g.clicks, g.impressions).trim()}  share of clicks ${pct(g.clicks, a.clicks).trim()}  share of impr ${pct(g.impressions, a.impressions).trim()}`)
+  const byPage = new Map(all.map((r) => [r.keys[0], r]))
+  console.log('aiClk   aiImpr  aiCTR   clk%    impr%   page')
+  for (const r of ai) {
+    const o = byPage.get(r.keys[0]) ?? { clicks: 0, impressions: 0 }
+    console.log(
+      `${String(r.clicks).padEnd(8)}${String(r.impressions).padEnd(8)}${pct(r.clicks, r.impressions)}  ${pct(r.clicks, o.clicks)}  ${pct(r.impressions, o.impressions)}  ${r.keys[0]}`
     )
   }
 }
@@ -100,6 +133,10 @@ const SM = `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(
 if (cmd === 'sites') console.log(JSON.stringify(await api(tok, 'https://www.googleapis.com/webmasters/v3/sites'), null, 2))
 else if (cmd === 'queries') await analytics(tok, 'query', Number(rest[0]) || 90)
 else if (cmd === 'pages') await analytics(tok, 'page', Number(rest[0]) || 90)
+else if (cmd === 'ai-pages' || cmd === 'ai-queries') {
+  if (cmd === 'ai-queries') console.log('note: the generativeAi scope cannot be grouped by query; showing pages')
+  await aiPages(tok, Number(rest[0]) || 90, Number(rest[1]) || 0)
+}
 else if (cmd === 'inspect') await inspect(tok, rest)
 else if (cmd === 'sitemaps') {
   for (const m of (await api(tok, SM)).sitemap ?? [])
@@ -110,4 +147,4 @@ else if (cmd === 'sitemaps') {
 } else if (cmd === 'drop' && rest[0]) {
   await api(tok, `${SM}/${encodeURIComponent(rest[0])}`, null, 'DELETE')
   console.log('removed', rest[0])
-} else console.log('usage: node scripts/gsc.mjs sites | queries [days] | pages [days] | inspect [url ...]')
+} else console.log('usage: node scripts/gsc.mjs sites | queries [days] | pages [days] | ai-pages [days] [back] | inspect [url ...]')
