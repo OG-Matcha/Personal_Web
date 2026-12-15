@@ -86,7 +86,7 @@
   lane: academic
   title: 學生學習護照 金質獎
   org: 國立中央大學
-  detail: 就學期間參與各類學習活動，由學校頒發
+  detail: 四類學習活動認證時數達 300 小時（畢業門檻為 100 小時）
   # 獎狀日期 2026-05-23。不連 tcert.co 的證書頁：那頁會顯示已停用的私人信箱，圖上的 QR code 也因此模糊
   evidence: /proof/ncu-2026-learning-passport-gold.webp
 
