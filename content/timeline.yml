@@ -18,6 +18,15 @@
 # -----------------------------------------------------------------------------
 
 - date: 2026-12
+  kind: honor
+  lane: academic
+  title: 國泰人壽金融科技專題製作獎學金
+  org: 國泰人壽 · 國立中央大學資訊管理學系
+  detail: 以金融科技專題獲獎，依動機、創意、可行性、商業模式與完成度評選
+  # 獎狀日期 2026-12-17。徵選公告（評選標準）：https://im.mgt.ncu.edu.tw/homes/9600/post ；系上若公布得獎名單再補連結
+  evidence: /proof/ncu-2026-cathay-fintech-scholarship.webp
+
+- date: 2026-12
   kind: role
   lane: practice
   title: AI郵報 OPEN LAB 2026 社群夥伴（Community Partner）
