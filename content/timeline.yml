@@ -22,9 +22,12 @@
   lane: academic
   title: 國泰人壽金融科技專題製作獎學金
   org: 國泰人壽 · 國立中央大學資訊管理學系
-  detail: 本屆唯一獲獎者；以金融科技專題參選，依動機、創意、可行性、商業模式與完成度評選
-  # 獎狀日期 2026-12-17。徵選公告（評選標準）：https://im.mgt.ncu.edu.tw/homes/9600/post ；系上若公布得獎名單再補連結
-  evidence: /proof/ncu-2026-cathay-fintech-scholarship.webp
+  detail: 115 學年度第一學期唯一獲獎者；以財伴 oSave 參選，依動機、創意、可行性、商業模式與完成度評選
+  project: osave
+  # 獎狀日期 2026-12-17，掃描檔 /proof/ncu-2026-cathay-fintech-scholarship.webp。
+  # 徵選公告（評選標準）：https://im.mgt.ncu.edu.tw/homes/9600/post
+  # 得獎公告 2026-12-18（只列一人、附頒獎照，照片來源國泰人壽）：
+  evidence: https://im.mgt.ncu.edu.tw/homes/9629/post
 
 - date: 2026-12
   kind: role
