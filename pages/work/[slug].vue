@@ -15,7 +15,7 @@ if (!work) {
 }
 
 const evidence = computed(() =>
-  timeline.filter((e) => e.project === work.slug && (e.kind === 'award' || e.kind === 'grant'))
+  timeline.filter((e) => e.project === work.slug && ['award', 'grant', 'honor'].includes(e.kind))
 )
 
 // A case may name itself the way people search for it (seoTitle) and lead its

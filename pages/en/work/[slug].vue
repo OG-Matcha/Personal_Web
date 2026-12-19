@@ -36,7 +36,7 @@ const work = {
 }
 
 const evidence = timeline
-  .filter((t) => t.project === zh.slug && (t.kind === 'award' || t.kind === 'grant'))
+  .filter((t) => t.project === zh.slug && ['award', 'grant', 'honor'].includes(t.kind))
   .map((t) => ({ ...t, ...(en.timeline?.[`${t.date} ${t.title}`] ?? {}) }))
 
 const schema = workSchema(zh, { lang: 'en', name: work.title, description: e.summary ?? zh.summary })
