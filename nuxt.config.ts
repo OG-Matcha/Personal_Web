@@ -157,6 +157,8 @@ export default defineNuxtConfig({
         { name: 'description', content: DESCRIPTION },
         { name: 'author', content: '黃鉅燊 (Ju-Shen Huang)' },
         { name: 'robots', content: 'index, follow' },
+        // AdSense site ownership check: a meta tag only, no ad script here. Ads run on the tool subdomains (2026-12-22).
+        { name: 'google-adsense-account', content: 'ca-pub-5994035127627322' },
         // A second, stricter policy on top of the one the host sends (both are
         // enforced). The host's is shared with other sites on the domain and
         // allows jQuery, cdnjs and Google Fonts hosts this site never loads;
